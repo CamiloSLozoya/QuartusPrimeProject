@@ -1,0 +1,105 @@
+{
+	"partitions" : [
+		{
+			"name" : "Top",
+			"pins" : [
+				{
+					"name" : "S[0]",
+					"strict" : false
+				},
+				{
+					"name" : "S[1]",
+					"strict" : false
+				},
+				{
+					"name" : "S[2]",
+					"strict" : false
+				},
+				{
+					"name" : "S[3]",
+					"strict" : false
+				},
+				{
+					"name" : "SevenSeg[0]",
+					"strict" : false
+				},
+				{
+					"name" : "SevenSeg[1]",
+					"strict" : false
+				},
+				{
+					"name" : "SevenSeg[2]",
+					"strict" : false
+				},
+				{
+					"name" : "SevenSeg[3]",
+					"strict" : false
+				},
+				{
+					"name" : "SevenSeg[4]",
+					"strict" : false
+				},
+				{
+					"name" : "SevenSeg[5]",
+					"strict" : false
+				},
+				{
+					"name" : "SevenSeg[6]",
+					"strict" : false
+				},
+				{
+					"name" : "SevenSeg[7]",
+					"strict" : false
+				},
+				{
+					"name" : "overflow[0]",
+					"strict" : false
+				},
+				{
+					"name" : "overflow[1]",
+					"strict" : false
+				},
+				{
+					"name" : "overflow[2]",
+					"strict" : false
+				},
+				{
+					"name" : "overflow[3]",
+					"strict" : false
+				},
+				{
+					"name" : "B[3]",
+					"strict" : false
+				},
+				{
+					"name" : "A[3]",
+					"strict" : false
+				},
+				{
+					"name" : "B[0]",
+					"strict" : false
+				},
+				{
+					"name" : "A[0]",
+					"strict" : false
+				},
+				{
+					"name" : "B[1]",
+					"strict" : false
+				},
+				{
+					"name" : "A[1]",
+					"strict" : false
+				},
+				{
+					"name" : "B[2]",
+					"strict" : false
+				},
+				{
+					"name" : "A[2]",
+					"strict" : false
+				}
+			]
+		}
+	]
+}

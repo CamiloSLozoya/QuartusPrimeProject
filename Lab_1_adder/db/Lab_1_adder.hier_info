@@ -1,0 +1,31 @@
+|Lab_1_adder
+A[0] => Add0.IN4
+A[1] => Add0.IN3
+A[2] => Add0.IN2
+A[3] => Add0.IN1
+A[3] => overflow.IN0
+A[3] => overflow.IN0
+B[0] => Add0.IN8
+B[1] => Add0.IN7
+B[2] => Add0.IN6
+B[3] => Add0.IN5
+B[3] => overflow.IN1
+B[3] => overflow.IN1
+S[0] << Add0.DB_MAX_OUTPUT_PORT_TYPE
+S[1] << Add0.DB_MAX_OUTPUT_PORT_TYPE
+S[2] << Add0.DB_MAX_OUTPUT_PORT_TYPE
+S[3] << Add0.DB_MAX_OUTPUT_PORT_TYPE
+SevenSeg[0] << SevenSeg.DB_MAX_OUTPUT_PORT_TYPE
+SevenSeg[1] << SevenSeg.DB_MAX_OUTPUT_PORT_TYPE
+SevenSeg[2] << SevenSeg.DB_MAX_OUTPUT_PORT_TYPE
+SevenSeg[3] << SevenSeg.DB_MAX_OUTPUT_PORT_TYPE
+SevenSeg[4] << SevenSeg.DB_MAX_OUTPUT_PORT_TYPE
+SevenSeg[5] << SevenSeg.DB_MAX_OUTPUT_PORT_TYPE
+SevenSeg[6] << SevenSeg.DB_MAX_OUTPUT_PORT_TYPE
+SevenSeg[7] << SevenSeg.DB_MAX_OUTPUT_PORT_TYPE
+overflow[0] << overflow.DB_MAX_OUTPUT_PORT_TYPE
+overflow[1] << overflow.DB_MAX_OUTPUT_PORT_TYPE
+overflow[2] << overflow.DB_MAX_OUTPUT_PORT_TYPE
+overflow[3] << overflow.DB_MAX_OUTPUT_PORT_TYPE
+
+
