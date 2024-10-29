@@ -1,0 +1,18 @@
+module RegFile (
+Rd,
+Rs,
+Rt,
+Data, 
+BusA,
+BusB);
+
+parameter n=32; //Number of bits in a word
+parameter register=32// number of registers
+parameter Reg_Address= 5 //The number of bits to address all registers 
+
+input Rd [Reg_Address-1:0];
+input Rs [Reg_Address-1:0];
+input Rt [Reg_Address-1:0];
+input Data [n-1:0];
+
+reg [n-1:0] Red_file [registers-1:0];

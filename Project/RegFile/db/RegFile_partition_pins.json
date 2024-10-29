@@ -1,0 +1,465 @@
+{
+	"partitions" : [
+		{
+			"name" : "Top",
+			"pins" : [
+				{
+					"name" : "BusA[0]",
+					"strict" : false
+				},
+				{
+					"name" : "BusA[1]",
+					"strict" : false
+				},
+				{
+					"name" : "BusA[2]",
+					"strict" : false
+				},
+				{
+					"name" : "BusA[3]",
+					"strict" : false
+				},
+				{
+					"name" : "BusA[4]",
+					"strict" : false
+				},
+				{
+					"name" : "BusA[5]",
+					"strict" : false
+				},
+				{
+					"name" : "BusA[6]",
+					"strict" : false
+				},
+				{
+					"name" : "BusA[7]",
+					"strict" : false
+				},
+				{
+					"name" : "BusA[8]",
+					"strict" : false
+				},
+				{
+					"name" : "BusA[9]",
+					"strict" : false
+				},
+				{
+					"name" : "BusA[10]",
+					"strict" : false
+				},
+				{
+					"name" : "BusA[11]",
+					"strict" : false
+				},
+				{
+					"name" : "BusA[12]",
+					"strict" : false
+				},
+				{
+					"name" : "BusA[13]",
+					"strict" : false
+				},
+				{
+					"name" : "BusA[14]",
+					"strict" : false
+				},
+				{
+					"name" : "BusA[15]",
+					"strict" : false
+				},
+				{
+					"name" : "BusA[16]",
+					"strict" : false
+				},
+				{
+					"name" : "BusA[17]",
+					"strict" : false
+				},
+				{
+					"name" : "BusA[18]",
+					"strict" : false
+				},
+				{
+					"name" : "BusA[19]",
+					"strict" : false
+				},
+				{
+					"name" : "BusA[20]",
+					"strict" : false
+				},
+				{
+					"name" : "BusA[21]",
+					"strict" : false
+				},
+				{
+					"name" : "BusA[22]",
+					"strict" : false
+				},
+				{
+					"name" : "BusA[23]",
+					"strict" : false
+				},
+				{
+					"name" : "BusA[24]",
+					"strict" : false
+				},
+				{
+					"name" : "BusA[25]",
+					"strict" : false
+				},
+				{
+					"name" : "BusA[26]",
+					"strict" : false
+				},
+				{
+					"name" : "BusA[27]",
+					"strict" : false
+				},
+				{
+					"name" : "BusA[28]",
+					"strict" : false
+				},
+				{
+					"name" : "BusA[29]",
+					"strict" : false
+				},
+				{
+					"name" : "BusA[30]",
+					"strict" : false
+				},
+				{
+					"name" : "BusA[31]",
+					"strict" : false
+				},
+				{
+					"name" : "BusB[0]",
+					"strict" : false
+				},
+				{
+					"name" : "BusB[1]",
+					"strict" : false
+				},
+				{
+					"name" : "BusB[2]",
+					"strict" : false
+				},
+				{
+					"name" : "BusB[3]",
+					"strict" : false
+				},
+				{
+					"name" : "BusB[4]",
+					"strict" : false
+				},
+				{
+					"name" : "BusB[5]",
+					"strict" : false
+				},
+				{
+					"name" : "BusB[6]",
+					"strict" : false
+				},
+				{
+					"name" : "BusB[7]",
+					"strict" : false
+				},
+				{
+					"name" : "BusB[8]",
+					"strict" : false
+				},
+				{
+					"name" : "BusB[9]",
+					"strict" : false
+				},
+				{
+					"name" : "BusB[10]",
+					"strict" : false
+				},
+				{
+					"name" : "BusB[11]",
+					"strict" : false
+				},
+				{
+					"name" : "BusB[12]",
+					"strict" : false
+				},
+				{
+					"name" : "BusB[13]",
+					"strict" : false
+				},
+				{
+					"name" : "BusB[14]",
+					"strict" : false
+				},
+				{
+					"name" : "BusB[15]",
+					"strict" : false
+				},
+				{
+					"name" : "BusB[16]",
+					"strict" : false
+				},
+				{
+					"name" : "BusB[17]",
+					"strict" : false
+				},
+				{
+					"name" : "BusB[18]",
+					"strict" : false
+				},
+				{
+					"name" : "BusB[19]",
+					"strict" : false
+				},
+				{
+					"name" : "BusB[20]",
+					"strict" : false
+				},
+				{
+					"name" : "BusB[21]",
+					"strict" : false
+				},
+				{
+					"name" : "BusB[22]",
+					"strict" : false
+				},
+				{
+					"name" : "BusB[23]",
+					"strict" : false
+				},
+				{
+					"name" : "BusB[24]",
+					"strict" : false
+				},
+				{
+					"name" : "BusB[25]",
+					"strict" : false
+				},
+				{
+					"name" : "BusB[26]",
+					"strict" : false
+				},
+				{
+					"name" : "BusB[27]",
+					"strict" : false
+				},
+				{
+					"name" : "BusB[28]",
+					"strict" : false
+				},
+				{
+					"name" : "BusB[29]",
+					"strict" : false
+				},
+				{
+					"name" : "BusB[30]",
+					"strict" : false
+				},
+				{
+					"name" : "BusB[31]",
+					"strict" : false
+				},
+				{
+					"name" : "clk",
+					"strict" : false
+				},
+				{
+					"name" : "Rs[3]",
+					"strict" : false
+				},
+				{
+					"name" : "Rs[2]",
+					"strict" : false
+				},
+				{
+					"name" : "Rs[0]",
+					"strict" : false
+				},
+				{
+					"name" : "Rs[1]",
+					"strict" : false
+				},
+				{
+					"name" : "Rs[4]",
+					"strict" : false
+				},
+				{
+					"name" : "reset",
+					"strict" : false
+				},
+				{
+					"name" : "Rt[3]",
+					"strict" : false
+				},
+				{
+					"name" : "Rt[2]",
+					"strict" : false
+				},
+				{
+					"name" : "Rt[0]",
+					"strict" : false
+				},
+				{
+					"name" : "Rt[1]",
+					"strict" : false
+				},
+				{
+					"name" : "Rt[4]",
+					"strict" : false
+				},
+				{
+					"name" : "DataIn[0]",
+					"strict" : false
+				},
+				{
+					"name" : "Rd[1]",
+					"strict" : false
+				},
+				{
+					"name" : "Rd[0]",
+					"strict" : false
+				},
+				{
+					"name" : "DataEnable",
+					"strict" : false
+				},
+				{
+					"name" : "Rd[4]",
+					"strict" : false
+				},
+				{
+					"name" : "Rd[2]",
+					"strict" : false
+				},
+				{
+					"name" : "Rd[3]",
+					"strict" : false
+				},
+				{
+					"name" : "DataIn[1]",
+					"strict" : false
+				},
+				{
+					"name" : "DataIn[2]",
+					"strict" : false
+				},
+				{
+					"name" : "DataIn[3]",
+					"strict" : false
+				},
+				{
+					"name" : "DataIn[4]",
+					"strict" : false
+				},
+				{
+					"name" : "DataIn[5]",
+					"strict" : false
+				},
+				{
+					"name" : "DataIn[6]",
+					"strict" : false
+				},
+				{
+					"name" : "DataIn[7]",
+					"strict" : false
+				},
+				{
+					"name" : "DataIn[8]",
+					"strict" : false
+				},
+				{
+					"name" : "DataIn[9]",
+					"strict" : false
+				},
+				{
+					"name" : "DataIn[10]",
+					"strict" : false
+				},
+				{
+					"name" : "DataIn[11]",
+					"strict" : false
+				},
+				{
+					"name" : "DataIn[12]",
+					"strict" : false
+				},
+				{
+					"name" : "DataIn[13]",
+					"strict" : false
+				},
+				{
+					"name" : "DataIn[14]",
+					"strict" : false
+				},
+				{
+					"name" : "DataIn[15]",
+					"strict" : false
+				},
+				{
+					"name" : "DataIn[16]",
+					"strict" : false
+				},
+				{
+					"name" : "DataIn[17]",
+					"strict" : false
+				},
+				{
+					"name" : "DataIn[18]",
+					"strict" : false
+				},
+				{
+					"name" : "DataIn[19]",
+					"strict" : false
+				},
+				{
+					"name" : "DataIn[20]",
+					"strict" : false
+				},
+				{
+					"name" : "DataIn[21]",
+					"strict" : false
+				},
+				{
+					"name" : "DataIn[22]",
+					"strict" : false
+				},
+				{
+					"name" : "DataIn[23]",
+					"strict" : false
+				},
+				{
+					"name" : "DataIn[24]",
+					"strict" : false
+				},
+				{
+					"name" : "DataIn[25]",
+					"strict" : false
+				},
+				{
+					"name" : "DataIn[26]",
+					"strict" : false
+				},
+				{
+					"name" : "DataIn[27]",
+					"strict" : false
+				},
+				{
+					"name" : "DataIn[28]",
+					"strict" : false
+				},
+				{
+					"name" : "DataIn[29]",
+					"strict" : false
+				},
+				{
+					"name" : "DataIn[30]",
+					"strict" : false
+				},
+				{
+					"name" : "DataIn[31]",
+					"strict" : false
+				}
+			]
+		}
+	]
+}

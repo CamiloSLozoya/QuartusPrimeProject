@@ -1,0 +1,29 @@
+module ALU (
+	input  [2:0] A;
+	input  [2:0] B;
+	input  [2:0] Op;
+	output [2:0] R;
+	output Cout;
+
+);
+
+
+
+assign mul =A*B;
+assign S=A+B;
+
+assign R =  	(Op ==3'b000) ? (A + B):
+            	(Op ==3'b001) ? (A & B):
+            	(Op ==3'b010) ? (A | B):
+            	(Op ==3'b011) ? (~A):
+            	(Op ==3'b100) ? (A ^ B):
+            	(Op ==3'b101) ? (~A + 1):
+            	(Op ==3'b111) ? (A * B):
+            	(Op ==3'b110) ? (A == B):
+            	3'b000;
+           	 
+assign Cout = (Op ==3'b000)?((~A[2] & ~B[2] & S[2]) | (A[2] & B[2] & ~S[2])):
+              (Op ==3'b111)?(mul[4]^mul[3]):
+              	1'b0;
+
+endmodule
