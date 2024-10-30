@@ -1,4 +1,4 @@
-module ALU ( A, B, Op, S, Negative, Zero);
+module ALU (A, B, Op, S);
 
 parameter n=32; //Parameter of number of bits
 parameter p=5; //Number of bits of the opecode of ALU
@@ -10,42 +10,44 @@ input wire [n-1:0] A;
 input wire [n-1:0] B;
 input wire [p-1:0] Op;
 output reg [n-1:0] S;
-output reg Negative;
-output reg Zero;
+
 
 
 always @(*) begin 
 	case(Op)
-	// Aritmetic operatios 
-		4'd0: S= A+B;
-		4'd1: S= A-B;
-		4'd2: S= A*B;
-		4'd3: S= A/B;
-		4'd4: S= A%B;
-		4'd5: S= (~A)+1;
-	// Logical operations
-		4'd6: S= A&B;
-		4'd7: S= ~(A&B);
-		4'd8: S= A|B;
-		4'd9: S= ~(A|B);
-		4'd10: S= A^B;
-		4'd11: S=~(A^B);
-	//Shift
-		4'd12: S=A<<B;
-		4'd13: S= A>>B;
-		4'd14: S= (A>>B)|(n_1<<B);
-	//Set results
-		4'd15: S= (A==B);
-		4'd16: S= (A!=B);
-		4'd17: S= (A<B);
-		4'd18: S= (A<=B);
-		4'd19: S= (A>B);
-		4'd20: S= (A>=B);
-		4'd21: S= n_1;
+	// Set operatios 
+		4'b00001: S= (A==B);
+		4'b00011: S= (A!=B);
+		4'b00101: S= (A<B);
+		4'b00111: S= (A<=B);
+		4'b00010: S= (A>B);
+		4'b00100: S= (A>=B);
+	// Arithmetic operations
+		4'b00110: S= (A+B);
+		4'b01000: S= (A+B);
+		4'b01001: S= (A-B);
+		4'b01010: S= (A-B);
+		4'b01011: S= (A*B);
+		4'b01100: S= (A*B);
+		4'b01101: S= (A/B);
+		4'b01110: S= (A%B);
+	// Bitwise operations
+		4'b01111: S= A&B;
+		4'b10000: S= A|B;
+		4'b10001: S= A^B;
+		4'b10010: S= ~(A&B);
+		4'b10011: S= ~(A|B);
+		4'b10100: S=~(A^B);
+		4'b10101: S=~(A);
+		4'b10110: S=~(A)+1;
+	//Shift operations
+		4'b10111: S=A<<B;
+		4'b11000: S= A>>B;
+		4'b11001: S= (A>>B)|(n_1<<B);
+	//Move 
+		4'b10110: S= B;
 		default: S=n_0;
 	endcase
-	Negative = S[n-1];
-	Zero = (S==n_0);
 
 end
 

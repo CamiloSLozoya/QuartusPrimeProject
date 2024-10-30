@@ -1,30 +1,27 @@
 module DataMemory (
 clk,
 reset,
-WriteEnable,
-WordEnable,
+funcOperator, // this selects if the function write a word, hw od a byte
 address,
 DataIn,
 DataOut
 );
-
+// Memory of 65kB and 16 bits addressable 
 parameter WordSize = 32;
 parameter MemSize = 65536;
-parameter MemBitAddress = 16;
+parameter MemBitAddress = 16; 
 parameter ByteSize = 8;
-parameter WordByteRel =4; //=InstSize/ByteSize
 parameter zero_b=8'b0;
+parameter zero_hw=16'b0;
 parameter zero_w=32'b0;
 
 input wire clk;
 input wire reset;
-input wire WriteEnable; // 0 for normal work, 1 for load instruction
-input wire WordEnable;
+input wire [2:0] funcOperator; // Check ISA
 input wire [MemBitAddress-1:0]address;
 input wire [WordSize-1:0] DataIn;
 output reg [WordSize-1:0] DataOut;
 
-reg [ByteSize-1:0] Word [WordByteRel-1:0];
 reg [MemBitAddress-1:0] ResetPointer;
 reg [ByteSize-1:0] DataMem [MemSize-1:0];
 
@@ -32,35 +29,44 @@ reg [ByteSize-1:0] DataMem [MemSize-1:0];
 always @(posedge clk) begin
 	if(reset) begin
 	//Store Byte 
-		if (WriteEnable && !WordEnable) begin 
+		case (funcOperator)
+		// Single byte 
+			2'b001: begin // lb
+			DataOut[7:0]<=DataMem[address];
+			end
+			2'b010: begin //lhw
+			DataOut[15:8]<=DataMem[address];
+			DataOut[7:0]<=DataMem[address+1];
+			end
+			2'b011: begin //lw
+			DataOut[31:24]<=DataMem[address];
+			DataOut[23:16]<=DataMem[address+1];
+			DataOut[15:8]<=DataMem[address+2];
+			DataOut[7:0]<=DataMem[address+3];
+			end
+			2'b101: begin // sb
 			DataMem[address]<=DataIn[7:0];
 			DataOut<=zero_w;
-		end
-	//Store Word 
-		else if (WriteEnable && WordEnable) begin 
-			DataMem[address]<=DataIn[7:0];
-			DataMem[address+1]<=DataIn[15:8];
-			DataMem[address+2]<=DataIn[23:16];
-			DataMem[address+3]<=DataIn[31:24];
+			end
+			2'b110: begin // shw
+			DataMem[address]<=DataIn[15:8];
+			DataMem[address+1]<=DataIn[7:0];
 			DataOut<=zero_w;
-		end
-	//Load Byte
-		else if (!WriteEnable && !WordEnable) begin
-			DataOut[7:0]<=DataMem[address];
-		end
-	//Load Word
-		else if (!WriteEnable && WordEnable) begin
-			DataOut[7:0]<=DataMem[address];
-			DataOut[15:8]<=DataMem[address+1];
-			DataOut[23:16]<=DataMem[address+2];
-			DataOut[31:24]<=DataMem[address+3];
-		end
-	//Error case
-		else begin
+			end
+			2'b110: begin // sw
+			DataMem[address]<=DataIn[31:24];
+			DataMem[address+1]<=DataIn[23:16];
+			DataMem[address+2]<=DataIn[15:8];
+			DataMem[address+3]<=DataIn[7:0];
 			DataOut<=zero_w;
-		end
-		ResetPointer<=16'b0;
+			end
+			default begin 
+			DataOut<=zero_w;
+			end
+		endcase
+		ResetPointer<=zero_hw;
 	end
+
 	//reset
 	else begin
 		DataMem[ResetPointer]<=zero_b;

@@ -1,5 +1,5 @@
 Analysis & Synthesis report for ALU
-Thu Oct 17 18:20:42 2024
+Tue Oct 29 21:21:30 2024
 Quartus Prime Version 23.1std.1 Build 993 05/14/2024 SC Lite Edition
 
 
@@ -48,14 +48,14 @@ https://fpgasoftware.intel.com/eula.
 +----------------------------------------------------------------------------------+
 ; Analysis & Synthesis Summary                                                     ;
 +---------------------------------+------------------------------------------------+
-; Analysis & Synthesis Status     ; Successful - Thu Oct 17 18:20:41 2024          ;
+; Analysis & Synthesis Status     ; Successful - Tue Oct 29 21:21:30 2024          ;
 ; Quartus Prime Version           ; 23.1std.1 Build 993 05/14/2024 SC Lite Edition ;
 ; Revision Name                   ; ALU                                            ;
 ; Top-level Entity Name           ; ALU                                            ;
 ; Family                          ; Cyclone V                                      ;
 ; Logic utilization (in ALMs)     ; N/A                                            ;
 ; Total registers                 ; 0                                              ;
-; Total pins                      ; 102                                            ;
+; Total pins                      ; 101                                            ;
 ; Total virtual pins              ; 0                                              ;
 ; Total block memory bits         ; 0                                              ;
 ; Total DSP Blocks                ; 2                                              ;
@@ -174,48 +174,48 @@ https://fpgasoftware.intel.com/eula.
 +----------------------------+-------------+
 
 
-+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-; Analysis & Synthesis Source Files Read                                                                                                                                       ;
-+----------------------------------+-----------------+------------------------------+--------------------------------------------------------------------------------+---------+
-; File Name with User-Entered Path ; Used in Netlist ; File Type                    ; File Name with Absolute Path                                                   ; Library ;
-+----------------------------------+-----------------+------------------------------+--------------------------------------------------------------------------------+---------+
-; alu.v                            ; yes             ; Auto-Found Verilog HDL File  ; C:/Users/camil/Desktop/Quartus projects/Project/ALU/alu.v                      ;         ;
-; lpm_divide.tdf                   ; yes             ; Megafunction                 ; d:/quartusprime/quartus/libraries/megafunctions/lpm_divide.tdf                 ;         ;
-; abs_divider.inc                  ; yes             ; Megafunction                 ; d:/quartusprime/quartus/libraries/megafunctions/abs_divider.inc                ;         ;
-; sign_div_unsign.inc              ; yes             ; Megafunction                 ; d:/quartusprime/quartus/libraries/megafunctions/sign_div_unsign.inc            ;         ;
-; aglobal231.inc                   ; yes             ; Megafunction                 ; d:/quartusprime/quartus/libraries/megafunctions/aglobal231.inc                 ;         ;
-; db/lpm_divide_3dm.tdf            ; yes             ; Auto-Generated Megafunction  ; C:/Users/camil/Desktop/Quartus projects/Project/ALU/db/lpm_divide_3dm.tdf      ;         ;
-; db/sign_div_unsign_9nh.tdf       ; yes             ; Auto-Generated Megafunction  ; C:/Users/camil/Desktop/Quartus projects/Project/ALU/db/sign_div_unsign_9nh.tdf ;         ;
-; db/alt_u_div_o2f.tdf             ; yes             ; Auto-Generated Megafunction  ; C:/Users/camil/Desktop/Quartus projects/Project/ALU/db/alt_u_div_o2f.tdf       ;         ;
-; db/lpm_divide_65m.tdf            ; yes             ; Auto-Generated Megafunction  ; C:/Users/camil/Desktop/Quartus projects/Project/ALU/db/lpm_divide_65m.tdf      ;         ;
-+----------------------------------+-----------------+------------------------------+--------------------------------------------------------------------------------+---------+
++----------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Analysis & Synthesis Source Files Read                                                                                                                               ;
++----------------------------------+-----------------+------------------------------+------------------------------------------------------------------------+---------+
+; File Name with User-Entered Path ; Used in Netlist ; File Type                    ; File Name with Absolute Path                                           ; Library ;
++----------------------------------+-----------------+------------------------------+------------------------------------------------------------------------+---------+
+; alu.v                            ; yes             ; Auto-Found Verilog HDL File  ; C:/Users/camil/QuartusPrimeCode/Project/ALU/alu.v                      ;         ;
+; lpm_divide.tdf                   ; yes             ; Megafunction                 ; d:/quartusprime/quartus/libraries/megafunctions/lpm_divide.tdf         ;         ;
+; abs_divider.inc                  ; yes             ; Megafunction                 ; d:/quartusprime/quartus/libraries/megafunctions/abs_divider.inc        ;         ;
+; sign_div_unsign.inc              ; yes             ; Megafunction                 ; d:/quartusprime/quartus/libraries/megafunctions/sign_div_unsign.inc    ;         ;
+; aglobal231.inc                   ; yes             ; Megafunction                 ; d:/quartusprime/quartus/libraries/megafunctions/aglobal231.inc         ;         ;
+; db/lpm_divide_3dm.tdf            ; yes             ; Auto-Generated Megafunction  ; C:/Users/camil/QuartusPrimeCode/Project/ALU/db/lpm_divide_3dm.tdf      ;         ;
+; db/sign_div_unsign_9nh.tdf       ; yes             ; Auto-Generated Megafunction  ; C:/Users/camil/QuartusPrimeCode/Project/ALU/db/sign_div_unsign_9nh.tdf ;         ;
+; db/alt_u_div_o2f.tdf             ; yes             ; Auto-Generated Megafunction  ; C:/Users/camil/QuartusPrimeCode/Project/ALU/db/alt_u_div_o2f.tdf       ;         ;
+; db/lpm_divide_65m.tdf            ; yes             ; Auto-Generated Megafunction  ; C:/Users/camil/QuartusPrimeCode/Project/ALU/db/lpm_divide_65m.tdf      ;         ;
++----------------------------------+-----------------+------------------------------+------------------------------------------------------------------------+---------+
 
 
-+----------------------------------------------------------+
-; Analysis & Synthesis Resource Usage Summary              ;
-+---------------------------------------------+------------+
-; Resource                                    ; Usage      ;
-+---------------------------------------------+------------+
-; Estimate of Logic utilization (ALMs needed) ; 1475       ;
-;                                             ;            ;
-; Combinational ALUT usage for logic          ; 2726       ;
-;     -- 7 input functions                    ; 60         ;
-;     -- 6 input functions                    ; 164        ;
-;     -- 5 input functions                    ; 1146       ;
-;     -- 4 input functions                    ; 940        ;
-;     -- <=3 input functions                  ; 416        ;
-;                                             ;            ;
-; Dedicated logic registers                   ; 0          ;
-;                                             ;            ;
-; I/O pins                                    ; 102        ;
-;                                             ;            ;
-; Total DSP Blocks                            ; 2          ;
-;                                             ;            ;
-; Maximum fan-out node                        ; B[2]~input ;
-; Maximum fan-out                             ; 154        ;
-; Total fan-out                               ; 12981      ;
-; Average fan-out                             ; 4.43       ;
-+---------------------------------------------+------------+
++--------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Analysis & Synthesis Resource Usage Summary                                                                                                            ;
++---------------------------------------------+----------------------------------------------------------------------------------------------------------+
+; Resource                                    ; Usage                                                                                                    ;
++---------------------------------------------+----------------------------------------------------------------------------------------------------------+
+; Estimate of Logic utilization (ALMs needed) ; 1293                                                                                                     ;
+;                                             ;                                                                                                          ;
+; Combinational ALUT usage for logic          ; 2510                                                                                                     ;
+;     -- 7 input functions                    ; 2                                                                                                        ;
+;     -- 6 input functions                    ; 73                                                                                                       ;
+;     -- 5 input functions                    ; 1085                                                                                                     ;
+;     -- 4 input functions                    ; 930                                                                                                      ;
+;     -- <=3 input functions                  ; 420                                                                                                      ;
+;                                             ;                                                                                                          ;
+; Dedicated logic registers                   ; 0                                                                                                        ;
+;                                             ;                                                                                                          ;
+; I/O pins                                    ; 101                                                                                                      ;
+;                                             ;                                                                                                          ;
+; Total DSP Blocks                            ; 2                                                                                                        ;
+;                                             ;                                                                                                          ;
+; Maximum fan-out node                        ; lpm_divide:Div0|lpm_divide_3dm:auto_generated|sign_div_unsign_9nh:divider|alt_u_div_o2f:divider|sel[957] ;
+; Maximum fan-out                             ; 124                                                                                                      ;
+; Total fan-out                               ; 11677                                                                                                    ;
+; Average fan-out                             ; 4.30                                                                                                     ;
++---------------------------------------------+----------------------------------------------------------------------------------------------------------+
 
 
 +---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
@@ -223,15 +223,15 @@ https://fpgasoftware.intel.com/eula.
 +----------------------------------------+---------------------+---------------------------+-------------------+------------+------+--------------+------------------------------------------------------------------------------------------------------+---------------------+--------------+
 ; Compilation Hierarchy Node             ; Combinational ALUTs ; Dedicated Logic Registers ; Block Memory Bits ; DSP Blocks ; Pins ; Virtual Pins ; Full Hierarchy Name                                                                                  ; Entity Name         ; Library Name ;
 +----------------------------------------+---------------------+---------------------------+-------------------+------------+------+--------------+------------------------------------------------------------------------------------------------------+---------------------+--------------+
-; |ALU                                   ; 2726 (551)          ; 0 (0)                     ; 0                 ; 2          ; 102  ; 0            ; |ALU                                                                                                 ; ALU                 ; work         ;
-;    |lpm_divide:Div0|                   ; 1087 (0)            ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |ALU|lpm_divide:Div0                                                                                 ; lpm_divide          ; work         ;
-;       |lpm_divide_3dm:auto_generated|  ; 1087 (0)            ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |ALU|lpm_divide:Div0|lpm_divide_3dm:auto_generated                                                   ; lpm_divide_3dm      ; work         ;
-;          |sign_div_unsign_9nh:divider| ; 1087 (0)            ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |ALU|lpm_divide:Div0|lpm_divide_3dm:auto_generated|sign_div_unsign_9nh:divider                       ; sign_div_unsign_9nh ; work         ;
-;             |alt_u_div_o2f:divider|    ; 1087 (1087)         ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |ALU|lpm_divide:Div0|lpm_divide_3dm:auto_generated|sign_div_unsign_9nh:divider|alt_u_div_o2f:divider ; alt_u_div_o2f       ; work         ;
-;    |lpm_divide:Mod0|                   ; 1088 (0)            ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |ALU|lpm_divide:Mod0                                                                                 ; lpm_divide          ; work         ;
-;       |lpm_divide_65m:auto_generated|  ; 1088 (0)            ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |ALU|lpm_divide:Mod0|lpm_divide_65m:auto_generated                                                   ; lpm_divide_65m      ; work         ;
-;          |sign_div_unsign_9nh:divider| ; 1088 (0)            ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |ALU|lpm_divide:Mod0|lpm_divide_65m:auto_generated|sign_div_unsign_9nh:divider                       ; sign_div_unsign_9nh ; work         ;
-;             |alt_u_div_o2f:divider|    ; 1088 (1088)         ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |ALU|lpm_divide:Mod0|lpm_divide_65m:auto_generated|sign_div_unsign_9nh:divider|alt_u_div_o2f:divider ; alt_u_div_o2f       ; work         ;
+; |ALU                                   ; 2510 (264)          ; 0 (0)                     ; 0                 ; 2          ; 101  ; 0            ; |ALU                                                                                                 ; ALU                 ; work         ;
+;    |lpm_divide:Div0|                   ; 1128 (0)            ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |ALU|lpm_divide:Div0                                                                                 ; lpm_divide          ; work         ;
+;       |lpm_divide_3dm:auto_generated|  ; 1128 (0)            ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |ALU|lpm_divide:Div0|lpm_divide_3dm:auto_generated                                                   ; lpm_divide_3dm      ; work         ;
+;          |sign_div_unsign_9nh:divider| ; 1128 (0)            ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |ALU|lpm_divide:Div0|lpm_divide_3dm:auto_generated|sign_div_unsign_9nh:divider                       ; sign_div_unsign_9nh ; work         ;
+;             |alt_u_div_o2f:divider|    ; 1128 (1128)         ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |ALU|lpm_divide:Div0|lpm_divide_3dm:auto_generated|sign_div_unsign_9nh:divider|alt_u_div_o2f:divider ; alt_u_div_o2f       ; work         ;
+;    |lpm_divide:Mod0|                   ; 1118 (0)            ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |ALU|lpm_divide:Mod0                                                                                 ; lpm_divide          ; work         ;
+;       |lpm_divide_65m:auto_generated|  ; 1118 (0)            ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |ALU|lpm_divide:Mod0|lpm_divide_65m:auto_generated                                                   ; lpm_divide_65m      ; work         ;
+;          |sign_div_unsign_9nh:divider| ; 1118 (0)            ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |ALU|lpm_divide:Mod0|lpm_divide_65m:auto_generated|sign_div_unsign_9nh:divider                       ; sign_div_unsign_9nh ; work         ;
+;             |alt_u_div_o2f:divider|    ; 1118 (1118)         ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |ALU|lpm_divide:Mod0|lpm_divide_65m:auto_generated|sign_div_unsign_9nh:divider|alt_u_div_o2f:divider ; alt_u_div_o2f       ; work         ;
 +----------------------------------------+---------------------+---------------------------+-------------------+------------+------+--------------+------------------------------------------------------------------------------------------------------+---------------------+--------------+
 Note: For table entries with two numbers listed, the numbers in parentheses indicate the number of resources of the given type used by the specific entity alone. The numbers listed outside of parentheses indicate the total resources of the given type used by the specific entity and all of its sub-entities in the hierarchy.
 
@@ -269,25 +269,7 @@ Note: For table entries with two numbers listed, the numbers in parentheses indi
 +--------------------+-----------+---------------+----------------------+------------------------+------------+----------------------------+
 ; Multiplexer Inputs ; Bus Width ; Baseline Area ; Area if Restructured ; Saving if Restructured ; Registered ; Example Multiplexer Output ;
 +--------------------+-----------+---------------+----------------------+------------------------+------------+----------------------------+
-; 3:1                ; 10 bits   ; 20 LEs        ; 20 LEs               ; 0 LEs                  ; No         ; |ALU|ShiftLeft1            ;
-; 3:1                ; 26 bits   ; 52 LEs        ; 52 LEs               ; 0 LEs                  ; No         ; |ALU|ShiftLeft1            ;
-; 3:1                ; 2 bits    ; 4 LEs         ; 4 LEs                ; 0 LEs                  ; No         ; |ALU|ShiftLeft1            ;
-; 3:1                ; 2 bits    ; 4 LEs         ; 4 LEs                ; 0 LEs                  ; No         ; |ALU|ShiftLeft1            ;
-; 4:1                ; 8 bits    ; 16 LEs        ; 16 LEs               ; 0 LEs                  ; No         ; |ALU|ShiftRight0           ;
-; 4:1                ; 8 bits    ; 16 LEs        ; 16 LEs               ; 0 LEs                  ; No         ; |ALU|ShiftRight0           ;
-; 4:1                ; 8 bits    ; 16 LEs        ; 16 LEs               ; 0 LEs                  ; No         ; |ALU|ShiftRight0           ;
-; 4:1                ; 2 bits    ; 4 LEs         ; 4 LEs                ; 0 LEs                  ; No         ; |ALU|ShiftLeft0            ;
-; 4:1                ; 2 bits    ; 4 LEs         ; 4 LEs                ; 0 LEs                  ; No         ; |ALU|ShiftRight0           ;
-; 4:1                ; 50 bits   ; 100 LEs       ; 100 LEs              ; 0 LEs                  ; No         ; |ALU|ShiftRight0           ;
-; 3:1                ; 2 bits    ; 4 LEs         ; 4 LEs                ; 0 LEs                  ; No         ; |ALU|ShiftLeft1            ;
-; 3:1                ; 2 bits    ; 4 LEs         ; 4 LEs                ; 0 LEs                  ; No         ; |ALU|ShiftLeft1            ;
-; 4:1                ; 2 bits    ; 4 LEs         ; 4 LEs                ; 0 LEs                  ; No         ; |ALU|ShiftLeft1            ;
-; 4:1                ; 2 bits    ; 4 LEs         ; 4 LEs                ; 0 LEs                  ; No         ; |ALU|ShiftLeft1            ;
-; 6:1                ; 12 bits   ; 48 LEs        ; 48 LEs               ; 0 LEs                  ; No         ; |ALU|ShiftRight0           ;
-; 18:1               ; 15 bits   ; 180 LEs       ; 180 LEs              ; 0 LEs                  ; No         ; |ALU|Mux23                 ;
-; 9:1                ; 4 bits    ; 24 LEs        ; 24 LEs               ; 0 LEs                  ; No         ; |ALU|ShiftRight0           ;
-; 21:1               ; 12 bits   ; 168 LEs       ; 168 LEs              ; 0 LEs                  ; No         ; |ALU|Mux7                  ;
-; 24:1               ; 4 bits    ; 64 LEs        ; 64 LEs               ; 0 LEs                  ; No         ; |ALU|Mux0                  ;
+; 32:1               ; 31 bits   ; 651 LEs       ; 217 LEs              ; 434 LEs                ; No         ; |ALU|Mux30                 ;
 +--------------------+-----------+---------------+----------------------+------------------------+------------+----------------------------+
 
 
@@ -297,7 +279,7 @@ Note: For table entries with two numbers listed, the numbers in parentheses indi
 ; Parameter Name ; Value                            ; Type            ;
 +----------------+----------------------------------+-----------------+
 ; n              ; 32                               ; Signed Integer  ;
-; p              ; 4                                ; Signed Integer  ;
+; p              ; 5                                ; Signed Integer  ;
 ; n_0            ; 00000000000000000000000000000000 ; Unsigned Binary ;
 ; n_1            ; 11111111111111111111111111111111 ; Unsigned Binary ;
 +----------------+----------------------------------+-----------------+
@@ -355,28 +337,28 @@ Note: In order to hide this table in the UI and the text report file, please set
 +-----------------------+-----------------------------+
 ; Type                  ; Count                       ;
 +-----------------------+-----------------------------+
-; arriav_lcell_comb     ; 2726                        ;
+; arriav_lcell_comb     ; 2510                        ;
 ;     arith             ; 1206                        ;
 ;         0 data inputs ; 116                         ;
 ;         2 data inputs ; 104                         ;
 ;         5 data inputs ; 986                         ;
-;     extend            ; 60                          ;
-;         7 data inputs ; 60                          ;
-;     normal            ; 1410                        ;
-;         2 data inputs ; 78                          ;
-;         3 data inputs ; 74                          ;
-;         4 data inputs ; 934                         ;
-;         5 data inputs ; 160                         ;
-;         6 data inputs ; 164                         ;
+;     extend            ; 2                           ;
+;         7 data inputs ; 2                           ;
+;     normal            ; 1252                        ;
+;         2 data inputs ; 94                          ;
+;         3 data inputs ; 62                          ;
+;         4 data inputs ; 924                         ;
+;         5 data inputs ; 99                          ;
+;         6 data inputs ; 73                          ;
 ;     shared            ; 50                          ;
 ;         0 data inputs ; 6                           ;
 ;         2 data inputs ; 38                          ;
 ;         4 data inputs ; 6                           ;
 ; arriav_mac            ; 2                           ;
-; boundary_port         ; 102                         ;
+; boundary_port         ; 101                         ;
 ;                       ;                             ;
 ; Max LUT depth         ; 93.60                       ;
-; Average LUT depth     ; 77.76                       ;
+; Average LUT depth     ; 80.73                       ;
 +-----------------------+-----------------------------+
 
 
@@ -385,7 +367,7 @@ Note: In order to hide this table in the UI and the text report file, please set
 +----------------+--------------+
 ; Partition Name ; Elapsed Time ;
 +----------------+--------------+
-; Top            ; 00:00:09     ;
+; Top            ; 00:00:10     ;
 +----------------+--------------+
 
 
@@ -395,48 +377,69 @@ Note: In order to hide this table in the UI and the text report file, please set
 Info: *******************************************************************
 Info: Running Quartus Prime Analysis & Synthesis
     Info: Version 23.1std.1 Build 993 05/14/2024 SC Lite Edition
-    Info: Processing started: Thu Oct 17 18:20:15 2024
+    Info: Processing started: Tue Oct 29 21:20:59 2024
 Info: Command: quartus_map --read_settings_files=on --write_settings_files=off ALU -c ALU
 Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
 Info (20030): Parallel compilation is enabled and will use 16 of the 16 processors detected
+Warning (10229): Verilog HDL Expression warning at alu.v(36): truncated literal to match 4 bits File: C:/Users/camil/QuartusPrimeCode/Project/ALU/alu.v Line: 36
+Warning (10229): Verilog HDL Expression warning at alu.v(37): truncated literal to match 4 bits File: C:/Users/camil/QuartusPrimeCode/Project/ALU/alu.v Line: 37
+Warning (10229): Verilog HDL Expression warning at alu.v(38): truncated literal to match 4 bits File: C:/Users/camil/QuartusPrimeCode/Project/ALU/alu.v Line: 38
+Warning (10229): Verilog HDL Expression warning at alu.v(39): truncated literal to match 4 bits File: C:/Users/camil/QuartusPrimeCode/Project/ALU/alu.v Line: 39
+Warning (10229): Verilog HDL Expression warning at alu.v(40): truncated literal to match 4 bits File: C:/Users/camil/QuartusPrimeCode/Project/ALU/alu.v Line: 40
+Warning (10229): Verilog HDL Expression warning at alu.v(41): truncated literal to match 4 bits File: C:/Users/camil/QuartusPrimeCode/Project/ALU/alu.v Line: 41
+Warning (10229): Verilog HDL Expression warning at alu.v(42): truncated literal to match 4 bits File: C:/Users/camil/QuartusPrimeCode/Project/ALU/alu.v Line: 42
+Warning (10229): Verilog HDL Expression warning at alu.v(44): truncated literal to match 4 bits File: C:/Users/camil/QuartusPrimeCode/Project/ALU/alu.v Line: 44
+Warning (10229): Verilog HDL Expression warning at alu.v(45): truncated literal to match 4 bits File: C:/Users/camil/QuartusPrimeCode/Project/ALU/alu.v Line: 45
+Warning (10229): Verilog HDL Expression warning at alu.v(46): truncated literal to match 4 bits File: C:/Users/camil/QuartusPrimeCode/Project/ALU/alu.v Line: 46
+Warning (10229): Verilog HDL Expression warning at alu.v(48): truncated literal to match 4 bits File: C:/Users/camil/QuartusPrimeCode/Project/ALU/alu.v Line: 48
 Warning (12125): Using design file alu.v, which is not specified as a design file for the current project, but contains definitions for 1 design units and 1 entities in project
-    Info (12023): Found entity 1: ALU File: C:/Users/camil/Desktop/Quartus projects/Project/ALU/alu.v Line: 1
+    Info (12023): Found entity 1: ALU File: C:/Users/camil/QuartusPrimeCode/Project/ALU/alu.v Line: 1
 Info (12127): Elaborating entity "ALU" for the top level hierarchy
+Warning (10272): Verilog HDL Case Statement warning at alu.v(37): case item expression covers a value already covered by a previous case item File: C:/Users/camil/QuartusPrimeCode/Project/ALU/alu.v Line: 37
+Warning (10272): Verilog HDL Case Statement warning at alu.v(38): case item expression covers a value already covered by a previous case item File: C:/Users/camil/QuartusPrimeCode/Project/ALU/alu.v Line: 38
+Warning (10272): Verilog HDL Case Statement warning at alu.v(39): case item expression covers a value already covered by a previous case item File: C:/Users/camil/QuartusPrimeCode/Project/ALU/alu.v Line: 39
+Warning (10272): Verilog HDL Case Statement warning at alu.v(40): case item expression covers a value already covered by a previous case item File: C:/Users/camil/QuartusPrimeCode/Project/ALU/alu.v Line: 40
+Warning (10272): Verilog HDL Case Statement warning at alu.v(41): case item expression covers a value already covered by a previous case item File: C:/Users/camil/QuartusPrimeCode/Project/ALU/alu.v Line: 41
+Warning (10272): Verilog HDL Case Statement warning at alu.v(42): case item expression covers a value already covered by a previous case item File: C:/Users/camil/QuartusPrimeCode/Project/ALU/alu.v Line: 42
+Warning (10272): Verilog HDL Case Statement warning at alu.v(44): case item expression covers a value already covered by a previous case item File: C:/Users/camil/QuartusPrimeCode/Project/ALU/alu.v Line: 44
+Warning (10272): Verilog HDL Case Statement warning at alu.v(45): case item expression covers a value already covered by a previous case item File: C:/Users/camil/QuartusPrimeCode/Project/ALU/alu.v Line: 45
+Warning (10272): Verilog HDL Case Statement warning at alu.v(46): case item expression covers a value already covered by a previous case item File: C:/Users/camil/QuartusPrimeCode/Project/ALU/alu.v Line: 46
+Warning (10272): Verilog HDL Case Statement warning at alu.v(48): case item expression covers a value already covered by a previous case item File: C:/Users/camil/QuartusPrimeCode/Project/ALU/alu.v Line: 48
 Info (278001): Inferred 2 megafunctions from design logic
-    Info (278004): Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "Div0" File: C:/Users/camil/Desktop/Quartus projects/Project/ALU/alu.v Line: 23
-    Info (278004): Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "Mod0" File: C:/Users/camil/Desktop/Quartus projects/Project/ALU/alu.v Line: 24
-Info (12130): Elaborated megafunction instantiation "lpm_divide:Div0" File: C:/Users/camil/Desktop/Quartus projects/Project/ALU/alu.v Line: 23
-Info (12133): Instantiated megafunction "lpm_divide:Div0" with the following parameter: File: C:/Users/camil/Desktop/Quartus projects/Project/ALU/alu.v Line: 23
+    Info (278004): Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "Div0" File: C:/Users/camil/QuartusPrimeCode/Project/ALU/alu.v Line: 32
+    Info (278004): Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "Mod0" File: C:/Users/camil/QuartusPrimeCode/Project/ALU/alu.v Line: 33
+Info (12130): Elaborated megafunction instantiation "lpm_divide:Div0" File: C:/Users/camil/QuartusPrimeCode/Project/ALU/alu.v Line: 32
+Info (12133): Instantiated megafunction "lpm_divide:Div0" with the following parameter: File: C:/Users/camil/QuartusPrimeCode/Project/ALU/alu.v Line: 32
     Info (12134): Parameter "LPM_WIDTHN" = "32"
     Info (12134): Parameter "LPM_WIDTHD" = "32"
     Info (12134): Parameter "LPM_NREPRESENTATION" = "UNSIGNED"
     Info (12134): Parameter "LPM_DREPRESENTATION" = "UNSIGNED"
 Info (12021): Found 1 design units, including 1 entities, in source file db/lpm_divide_3dm.tdf
-    Info (12023): Found entity 1: lpm_divide_3dm File: C:/Users/camil/Desktop/Quartus projects/Project/ALU/db/lpm_divide_3dm.tdf Line: 25
+    Info (12023): Found entity 1: lpm_divide_3dm File: C:/Users/camil/QuartusPrimeCode/Project/ALU/db/lpm_divide_3dm.tdf Line: 25
 Info (12021): Found 1 design units, including 1 entities, in source file db/sign_div_unsign_9nh.tdf
-    Info (12023): Found entity 1: sign_div_unsign_9nh File: C:/Users/camil/Desktop/Quartus projects/Project/ALU/db/sign_div_unsign_9nh.tdf Line: 25
+    Info (12023): Found entity 1: sign_div_unsign_9nh File: C:/Users/camil/QuartusPrimeCode/Project/ALU/db/sign_div_unsign_9nh.tdf Line: 25
 Info (12021): Found 1 design units, including 1 entities, in source file db/alt_u_div_o2f.tdf
-    Info (12023): Found entity 1: alt_u_div_o2f File: C:/Users/camil/Desktop/Quartus projects/Project/ALU/db/alt_u_div_o2f.tdf Line: 23
-Info (12130): Elaborated megafunction instantiation "lpm_divide:Mod0" File: C:/Users/camil/Desktop/Quartus projects/Project/ALU/alu.v Line: 24
-Info (12133): Instantiated megafunction "lpm_divide:Mod0" with the following parameter: File: C:/Users/camil/Desktop/Quartus projects/Project/ALU/alu.v Line: 24
+    Info (12023): Found entity 1: alt_u_div_o2f File: C:/Users/camil/QuartusPrimeCode/Project/ALU/db/alt_u_div_o2f.tdf Line: 23
+Info (12130): Elaborated megafunction instantiation "lpm_divide:Mod0" File: C:/Users/camil/QuartusPrimeCode/Project/ALU/alu.v Line: 33
+Info (12133): Instantiated megafunction "lpm_divide:Mod0" with the following parameter: File: C:/Users/camil/QuartusPrimeCode/Project/ALU/alu.v Line: 33
     Info (12134): Parameter "LPM_WIDTHN" = "32"
     Info (12134): Parameter "LPM_WIDTHD" = "32"
     Info (12134): Parameter "LPM_NREPRESENTATION" = "UNSIGNED"
     Info (12134): Parameter "LPM_DREPRESENTATION" = "UNSIGNED"
 Info (12021): Found 1 design units, including 1 entities, in source file db/lpm_divide_65m.tdf
-    Info (12023): Found entity 1: lpm_divide_65m File: C:/Users/camil/Desktop/Quartus projects/Project/ALU/db/lpm_divide_65m.tdf Line: 25
+    Info (12023): Found entity 1: lpm_divide_65m File: C:/Users/camil/QuartusPrimeCode/Project/ALU/db/lpm_divide_65m.tdf Line: 25
 Info (286030): Timing-Driven Synthesis is running
 Info (16010): Generating hard_block partition "hard_block:auto_generated_inst"
     Info (16011): Adding 0 node(s), including 0 DDIO, 0 PLL, 0 transceiver and 0 LCELL
-Info (21057): Implemented 2830 device resources after synthesis - the final resource count might be different
-    Info (21058): Implemented 68 input pins
-    Info (21059): Implemented 34 output pins
-    Info (21061): Implemented 2726 logic cells
+Info (21057): Implemented 2613 device resources after synthesis - the final resource count might be different
+    Info (21058): Implemented 69 input pins
+    Info (21059): Implemented 32 output pins
+    Info (21061): Implemented 2510 logic cells
     Info (21062): Implemented 2 DSP elements
-Info: Quartus Prime Analysis & Synthesis was successful. 0 errors, 2 warnings
-    Info: Peak virtual memory: 4876 megabytes
-    Info: Processing ended: Thu Oct 17 18:20:42 2024
-    Info: Elapsed time: 00:00:27
-    Info: Total CPU time (on all processors): 00:00:36
+Info: Quartus Prime Analysis & Synthesis was successful. 0 errors, 23 warnings
+    Info: Peak virtual memory: 4883 megabytes
+    Info: Processing ended: Tue Oct 29 21:21:30 2024
+    Info: Elapsed time: 00:00:31
+    Info: Total CPU time (on all processors): 00:00:29
 
 

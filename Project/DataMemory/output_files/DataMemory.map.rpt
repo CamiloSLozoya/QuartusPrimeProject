@@ -1,5 +1,5 @@
 Analysis & Synthesis report for DataMemory
-Sun Oct 20 21:21:08 2024
+Wed Oct 30 16:19:00 2024
 Quartus Prime Version 23.1std.1 Build 993 05/14/2024 SC Lite Edition
 
 
@@ -38,7 +38,7 @@ https://fpgasoftware.intel.com/eula.
 +------------------------------------------------------------------------------+
 ; Analysis & Synthesis Summary                                                 ;
 +-----------------------------+------------------------------------------------+
-; Analysis & Synthesis Status ; Failed - Sun Oct 20 21:21:08 2024              ;
+; Analysis & Synthesis Status ; Failed - Wed Oct 30 16:19:00 2024              ;
 ; Quartus Prime Version       ; 23.1std.1 Build 993 05/14/2024 SC Lite Edition ;
 ; Revision Name               ; DataMemory                                     ;
 ; Top-level Entity Name       ; DataMemory                                     ;
@@ -162,24 +162,27 @@ https://fpgasoftware.intel.com/eula.
 Info: *******************************************************************
 Info: Running Quartus Prime Analysis & Synthesis
     Info: Version 23.1std.1 Build 993 05/14/2024 SC Lite Edition
-    Info: Processing started: Sun Oct 20 21:20:54 2024
+    Info: Processing started: Wed Oct 30 16:18:45 2024
 Info: Command: quartus_map --read_settings_files=on --write_settings_files=off DataMemory -c DataMemory
 Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
 Info (20030): Parallel compilation is enabled and will use 16 of the 16 processors detected
-Error (10170): Verilog HDL syntax error at DataMemory.v(62) near text: "b";  expecting ";". Check for and fix any syntax errors that appear immediately before or at the specified keyword. The Intel FPGA Knowledge Database contains many articles with specific details on how to resolve this error. Visit the Knowledge Database at https://www.altera.com/support/support-resources/knowledge-base/search.html and search for this specific error message number. File: C:/Users/camil/Desktop/Quartus projects/Project/DataMemory/DataMemory.v Line: 62
-Error (10112): Ignored design unit "DataMemory" at DataMemory.v(1) due to previous errors File: C:/Users/camil/Desktop/Quartus projects/Project/DataMemory/DataMemory.v Line: 1
-Info (12021): Found 0 design units, including 0 entities, in source file datamemory.v
-Info (144001): Generated suppressed messages file C:/Users/camil/Desktop/Quartus projects/Project/DataMemory/output_files/DataMemory.map.smsg
-Error: Quartus Prime Analysis & Synthesis was unsuccessful. 2 errors, 1 warning
-    Error: Peak virtual memory: 4775 megabytes
-    Error: Processing ended: Sun Oct 20 21:21:08 2024
-    Error: Elapsed time: 00:00:14
-    Error: Total CPU time (on all processors): 00:00:25
+Warning (10229): Verilog HDL Expression warning at DataMemory.v(47): truncated literal to match 2 bits File: C:/Users/camil/QuartusPrimeCode/Project/DataMemory/DataMemory.v Line: 47
+Warning (10229): Verilog HDL Expression warning at DataMemory.v(51): truncated literal to match 2 bits File: C:/Users/camil/QuartusPrimeCode/Project/DataMemory/DataMemory.v Line: 51
+Warning (10229): Verilog HDL Expression warning at DataMemory.v(56): truncated literal to match 2 bits File: C:/Users/camil/QuartusPrimeCode/Project/DataMemory/DataMemory.v Line: 56
+Info (12021): Found 1 design units, including 1 entities, in source file datamemory.v
+    Info (12023): Found entity 1: DataMemory File: C:/Users/camil/QuartusPrimeCode/Project/DataMemory/DataMemory.v Line: 1
+Error (10161): Verilog HDL error at DataMemory.v(24): object "WordByteRel" is not declared. Verify the object name is correct. If the name is correct, declare the object. File: C:/Users/camil/QuartusPrimeCode/Project/DataMemory/DataMemory.v Line: 24
+Info (144001): Generated suppressed messages file C:/Users/camil/QuartusPrimeCode/Project/DataMemory/output_files/DataMemory.map.smsg
+Error: Quartus Prime Analysis & Synthesis was unsuccessful. 1 error, 4 warnings
+    Error: Peak virtual memory: 4773 megabytes
+    Error: Processing ended: Wed Oct 30 16:19:00 2024
+    Error: Elapsed time: 00:00:15
+    Error: Total CPU time (on all processors): 00:00:24
 
 
 +------------------------------------------+
 ; Analysis & Synthesis Suppressed Messages ;
 +------------------------------------------+
-The suppressed messages can be found in C:/Users/camil/Desktop/Quartus projects/Project/DataMemory/output_files/DataMemory.map.smsg.
+The suppressed messages can be found in C:/Users/camil/QuartusPrimeCode/Project/DataMemory/output_files/DataMemory.map.smsg.
 
 

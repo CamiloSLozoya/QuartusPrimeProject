@@ -15,7 +15,7 @@ parameter Reg_Address= 5; //The number of bits to address all registers
 parameter zero=32'b0;
 
 input wire clk;
-input wire reset;
+input wire reset; // Inverted logic
 input wire DataEnable;
 input wire [Reg_Address-1:0] Rd;
 input wire [Reg_Address-1:0] Rs;
@@ -25,11 +25,12 @@ output reg [n-1:0] BusA;
 output reg [n-1:0] BusB;
 
 reg [n-1:0] RegFile [registers-1:0];
-reg [Reg_Address:0] i;
+reg [Reg_Address-1:0] ResetPointer;
+
 
 always @(posedge clk) begin 
 	if (reset) begin 
-		if (!DataEnable && Rd!=0) begin 
+		if (DataEnable && Rd!=0) begin 
 			RegFile[Rd]<=DataIn;
 			BusA<=RegFile[Rs];
 			BusB<=RegFile[Rt];
@@ -38,12 +39,12 @@ always @(posedge clk) begin
 			BusA<=RegFile[Rs];
 			BusB<=RegFile[Rt];
 		end
+		ResetPointer<=0;
 	end
 	
 	else begin
-		for (i=0;i<registers;i=i+1) begin
-			RegFile[i]<=zero;
-		end
+		RegFile[ResetPointer]<=zero;
+		ResetPointer<=ResetPointer+1;
 	end
 end
 

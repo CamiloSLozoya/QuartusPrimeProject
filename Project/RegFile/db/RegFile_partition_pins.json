@@ -260,15 +260,39 @@
 					"strict" : false
 				},
 				{
+					"name" : "DataEnable",
+					"strict" : false
+				},
+				{
+					"name" : "Rd[2]",
+					"strict" : false
+				},
+				{
+					"name" : "Rd[3]",
+					"strict" : false
+				},
+				{
+					"name" : "Rd[4]",
+					"strict" : false
+				},
+				{
+					"name" : "reset",
+					"strict" : false
+				},
+				{
+					"name" : "Rd[0]",
+					"strict" : false
+				},
+				{
+					"name" : "Rd[1]",
+					"strict" : false
+				},
+				{
 					"name" : "clk",
 					"strict" : false
 				},
 				{
-					"name" : "Rs[3]",
-					"strict" : false
-				},
-				{
-					"name" : "Rs[2]",
+					"name" : "DataIn[0]",
 					"strict" : false
 				},
 				{
@@ -280,59 +304,15 @@
 					"strict" : false
 				},
 				{
+					"name" : "Rs[2]",
+					"strict" : false
+				},
+				{
+					"name" : "Rs[3]",
+					"strict" : false
+				},
+				{
 					"name" : "Rs[4]",
-					"strict" : false
-				},
-				{
-					"name" : "reset",
-					"strict" : false
-				},
-				{
-					"name" : "Rt[3]",
-					"strict" : false
-				},
-				{
-					"name" : "Rt[2]",
-					"strict" : false
-				},
-				{
-					"name" : "Rt[0]",
-					"strict" : false
-				},
-				{
-					"name" : "Rt[1]",
-					"strict" : false
-				},
-				{
-					"name" : "Rt[4]",
-					"strict" : false
-				},
-				{
-					"name" : "DataIn[0]",
-					"strict" : false
-				},
-				{
-					"name" : "Rd[1]",
-					"strict" : false
-				},
-				{
-					"name" : "Rd[0]",
-					"strict" : false
-				},
-				{
-					"name" : "DataEnable",
-					"strict" : false
-				},
-				{
-					"name" : "Rd[4]",
-					"strict" : false
-				},
-				{
-					"name" : "Rd[2]",
-					"strict" : false
-				},
-				{
-					"name" : "Rd[3]",
 					"strict" : false
 				},
 				{
@@ -457,6 +437,26 @@
 				},
 				{
 					"name" : "DataIn[31]",
+					"strict" : false
+				},
+				{
+					"name" : "Rt[0]",
+					"strict" : false
+				},
+				{
+					"name" : "Rt[1]",
+					"strict" : false
+				},
+				{
+					"name" : "Rt[2]",
+					"strict" : false
+				},
+				{
+					"name" : "Rt[3]",
+					"strict" : false
+				},
+				{
+					"name" : "Rt[4]",
 					"strict" : false
 				}
 			]
